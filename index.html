@@ -46,7 +46,7 @@ section{padding:92px 0}@media (max-width:760px){section{padding:64px 0}}
 .cab{position:sticky;top:0;z-index:40;background:rgba(15,16,18,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
 .cab .wrap{display:flex;align-items:center;gap:26px;min-height:72px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
-.logo span{display:grid;place-items:center;width:44px;height:44px;border-radius:9px;background:var(--rojo);font:800 1.25rem/1 var(--fx);color:#fff;letter-spacing:-.02em}
+.logo img{width:54px;height:50px;object-fit:contain;border-radius:8px}
 .logo b{font:800 1.55rem/1 var(--ft);text-transform:uppercase}.logo small{display:block;font:600 .7rem/1.2 var(--fx);color:var(--suave);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
 .menu{display:flex;gap:24px}.menu a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--suave)}.menu a:hover{color:var(--tinta)}
 .cab .btn{min-height:46px;padding:0 18px}
@@ -66,6 +66,7 @@ section{padding:92px 0}@media (max-width:760px){section{padding:64px 0}}
 .hero p.baja{max-width:44ch;font-size:clamp(1.06rem,1.5vw,1.22rem);color:#d9dadc;margin:22px 0 30px}
 .acc{display:grid;grid-template-columns:repeat(2,minmax(0,250px));gap:12px}
 .acc .btn-ubi{grid-column:1/-1;max-width:512px;background:transparent;border:2px dashed var(--ambar);color:var(--ambar)}.acc .btn-ubi:hover{background:rgba(255,180,0,.08)}
+.tels{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:18px 0 0;font:800 1.45rem/1 var(--ft);letter-spacing:.02em}.tels a{text-decoration:none}.tels a:hover{color:var(--ambar)}.tels .i{color:var(--rojo-txt)}.tels span{color:var(--suave)}
 .ubi-nota{font-size:.86rem;color:var(--suave);margin:10px 0 0;max-width:512px}
 @media (max-width:560px){.acc{grid-template-columns:1fr}.hero .wrap{padding:210px 0 40px}.hero>img{height:300px;object-position:50% 60%}.hero:after{background:linear-gradient(0deg,rgba(8,9,10,1) 58%,rgba(8,9,10,.35) 78%,rgba(8,9,10,.1))}}
 
@@ -141,9 +142,12 @@ form small{color:var(--suave)}
 .dato .i{width:26px;height:26px;color:var(--rojo-txt)}.dato b{font:800 1.5rem/1.1 var(--ft);text-transform:uppercase}.dato p{margin:0;color:var(--suave)}.dato a{color:var(--tinta);font-weight:600}
 @media (max-width:760px){.ubi-g{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--linea);padding:40px 0 110px;color:var(--suave);font-size:.92rem}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:var(--tinta)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.pie-logo{width:96px;height:96px}footer a{color:var(--tinta)}
 .raya{height:10px;background:repeating-linear-gradient(-45deg,var(--ambar) 0 14px,#111 14px 28px)}
 
+:root{--bg:var(--panel);--surface:var(--asfalto);--text:var(--tinta);--muted:var(--suave);--accent:var(--rojo-txt);--line:var(--linea);--font:var(--fx);--display:var(--ft);--asis-tone:var(--rojo-txt);--asis-radius:14px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:59;display:inline-flex;align-items:center;gap:10px;background:var(--rojo);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:13px 20px 13px 16px;border-radius:999px;box-shadow:0 14px 30px -12px rgba(0,0,0,.7)}.fab .i{width:24px;height:24px}.fab:hover{background:var(--rojo-osc)}
+@media (max-width:760px){.fab{bottom:72px;right:12px;padding:12px 14px}.fab .fab-txt{display:none}}
 /* barra de celular */
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:1fr 1fr;padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -8px 24px rgba(0,0,0,.4)}
 .barra a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:58px;font-weight:700;text-decoration:none;color:#fff}.barra .ll{background:var(--rojo)}.barra .wa{background:var(--wa)}
@@ -181,7 +185,7 @@ html.bloqueo{overflow:hidden}
 
 <div class="tope"><div class="wrap"><span><b>Todos los días, 7:00 a 23:30</b> · Colina y zona norte</span><span class="ocu"><a href="tel:+56979302890"><b>+56 9 7930 2890</b></a> · <a href="tel:+56940716421"><b>+56 9 4071 6421</b></a></span></div></div>
 <header class="cab"><div class="wrap">
-  <a class="logo" href="#inicio" aria-label="Grúas LM, ir al inicio"><span aria-hidden="true">LM</span><div><b>Grúas LM</b><small>Rescate y traslado</small></div></a>
+  <a class="logo" href="#inicio" aria-label="Grúas LM, ir al inicio"><img src="assets/logo-escudo.webp" alt="" width="54" height="50"><div><b>Grúas LM</b><small>Rescate y traslado</small></div></a>
   <nav class="menu" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#opiniones">Opiniones</a><a href="#cobertura">Cobertura</a><a href="#contacto">Contacto</a></nav>
   <a class="btn btn-rojo" href="tel:+56979302890"><svg class="i"><use href="#tel"/></svg>Llamar ahora</a>
   <button class="hamb" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><svg class="i"><use href="#menu"/></svg></button>
@@ -201,6 +205,7 @@ html.bloqueo{overflow:hidden}
       <button class="btn btn-ubi" type="button" data-ubi><svg class="i"><use href="#pin"/></svg>Enviar mi ubicación por WhatsApp</button>
     </div>
     <p class="ubi-nota" role="status">Le pedimos permiso para ver dónde está y armamos el mensaje con el mapa.</p>
+    <p class="tels"><svg class="i"><use href="#tel"/></svg><a href="tel:+56979302890">+56 9 7930 2890</a><span aria-hidden="true">·</span><a href="tel:+56940716421">+56 9 4071 6421</a></p>
   </div>
 </section>
 
@@ -289,8 +294,9 @@ html.bloqueo{overflow:hidden}
 </main>
 
 <div class="raya" aria-hidden="true"></div>
-<footer><div class="wrap"><span>&copy; <span id="y"></span> Grúas LM · Grúa, rescate y traslado de vehículos en Colina y la zona norte de Santiago</span><span><a href="tel:+56979302890">+56 9 7930 2890</a> · <a href="https://wa.me/56979302890" target="_blank" rel="noopener">WhatsApp</a></span></div></footer>
+<footer><div class="wrap"><img class="pie-logo" src="assets/logo-lm.webp" alt="Logo de Grúas LM" width="96" height="96" loading="lazy"><span>&copy; <span id="y"></span> Grúas LM · Grúa, rescate y traslado de vehículos en Colina y la zona norte de Santiago</span><span><a href="tel:+56979302890">+56 9 7930 2890</a> · <a href="https://wa.me/56979302890" target="_blank" rel="noopener">WhatsApp</a></span></div></footer>
 
+<a class="fab" href="https://wa.me/56979302890?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20necesito%20una%20gr%C3%BAa" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span class="fab-txt">Pedir grúa</span></a>
 <div class="barra"><a class="ll" href="tel:+56979302890"><svg class="i"><use href="#tel"/></svg>Llamar</a><a class="wa" href="https://wa.me/56979302890?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20necesito%20una%20gr%C3%BAa" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>WhatsApp</a></div>
 
 <dialog class="pop" id="pop" aria-labelledby="pop-tit" aria-describedby="pop-txt"><div class="pop-c">
@@ -317,7 +323,7 @@ D.querySelectorAll("form[data-cot]").forEach(function(f){f.addEventListener("sub
 })();
 </script>
 
-<script>window.ASISTENTE = {"negocio": "grúas L M servicio rescate y traslado 24/7", "persona": "grúas L M servicio rescate y traslado 24/7", "wa": "56979302890", "confirma": "los traslados se coordinan", "boton": "Pedir grúa", "saludo": "Hola, soy el asistente de grúas L M servicio rescate y traslado 24/7. ¿Qué vehículo necesita mover?", "cuando": [{"t": "Lo antes posible", "m": "Lo necesito lo antes posible."}, {"t": "Esta semana", "m": "Me acomoda esta semana."}, {"t": "Solo quiero un presupuesto", "m": "Por ahora solo quiero un presupuesto."}], "servicios": [{"n": "Remolque de vehículos", "info": "Retiramos su auto en panne o que no parte y lo llevamos al taller o a su casa.", "opts": [], "kw": "remolq|panne|no parte|pana|llevar|taller"}, {"n": "Vehículos siniestrados", "info": "Movemos su vehículo después de un choque, con cuidado al subirlo y bajarlo.", "opts": [], "kw": "choque|chocad|sinies|accident|seguro"}, {"n": "Asistencia en ruta", "info": "Si quedó detenido en la calle o en la carretera, vamos a buscarlo.", "opts": [], "kw": "ruta|carretera|calle|deten|emergen|rescat"}, {"n": "Camionetas y camiones livianos", "info": "También trasladamos camionetas y camiones livianos dentro y fuera de la ciudad.", "opts": [], "kw": "camion|camioneta|liviano|furgon|furgón"}], "faq": [{"pri": true, "kw": "precio|valor|cuanto|costo|cobra|sale|presupuesto|cotiz", "r": "El valor depende de la distancia y del vehículo. Cuénteme dónde está y a dónde va, y le dejo el mensaje listo."}, {"kw": "donde|direccion|ubicacion|comuna|zona|sector|llegan|van a|delivery|despacho", "r": "Trabajamos en toda la zona norte: desde Santiago centro hacia el norte, con Independencia, Recoleta, Conchalí, Quilicura, Colina, Lampa y Batuco, y también Los Andes y San Felipe. Si su comuna no está en la lista, escríbanos y le confirmamos."}, {"kw": "horario|hora|abren|atienden|sabado|domingo|noche|urgencia|emergencia|24", "r": "Atendemos todos los días de 7:00 a 23:30."}, {"kw": "pago|transferencia|efectivo|tarjeta|boleta|factura|convenio|isapre|fonasa", "r": "Las formas de pago se confirman por WhatsApp."}, {"kw": "garantia|seguro|confianza|quien|experiencia|opiniones|resenas", "r": "Grúas LM tiene 5,0 en Google con 89 opiniones. Destacan la puntualidad, el cuidado con el vehículo y que el valor se dice claro desde el principio."}]};</script>
+<script>window.ASISTENTE = {"negocio": "Grúas LM", "persona": "Grúas LM", "wa": "56979302890", "confirma": "los traslados se coordinan", "boton": "Pedir grúa", "saludo": "Hola, soy el asistente de Grúas LM. ¿Qué vehículo necesita mover?", "cuando": [{"t": "Lo antes posible", "m": "Lo necesito lo antes posible."}, {"t": "Esta semana", "m": "Me acomoda esta semana."}, {"t": "Solo quiero un presupuesto", "m": "Por ahora solo quiero un presupuesto."}], "servicios": [{"n": "Remolque de vehículos", "info": "Retiramos su auto en panne o que no parte y lo llevamos al taller o a su casa.", "opts": [], "kw": "remolq|panne|no parte|pana|llevar|taller"}, {"n": "Vehículos siniestrados", "info": "Movemos su vehículo después de un choque, con cuidado al subirlo y bajarlo.", "opts": [], "kw": "choque|chocad|sinies|accident|seguro"}, {"n": "Asistencia en ruta", "info": "Si quedó detenido en la calle o en la carretera, vamos a buscarlo.", "opts": [], "kw": "ruta|carretera|calle|deten|emergen|rescat"}, {"n": "Camionetas y camiones livianos", "info": "También trasladamos camionetas y camiones livianos dentro y fuera de la ciudad.", "opts": [], "kw": "camion|camioneta|liviano|furgon|furgón"}], "faq": [{"pri": true, "kw": "precio|valor|cuanto|costo|cobra|sale|presupuesto|cotiz", "r": "El valor depende de la distancia y del vehículo. Cuénteme dónde está y a dónde va, y le dejo el mensaje listo."}, {"kw": "donde|direccion|ubicacion|comuna|zona|sector|llegan|van a|delivery|despacho", "r": "Trabajamos en toda la zona norte: desde Santiago centro hacia el norte, con Independencia, Recoleta, Conchalí, Quilicura, Colina, Lampa y Batuco, y también Los Andes y San Felipe. Si su comuna no está en la lista, escríbanos y le confirmamos."}, {"kw": "horario|hora|abren|atienden|sabado|domingo|noche|urgencia|emergencia|24", "r": "Atendemos todos los días de 7:00 a 23:30."}, {"kw": "pago|transferencia|efectivo|tarjeta|boleta|factura|convenio|isapre|fonasa", "r": "Las formas de pago se confirman por WhatsApp."}, {"kw": "garantia|seguro|confianza|quien|experiencia|opiniones|resenas", "r": "Grúas LM tiene 5,0 en Google con 89 opiniones. Destacan la puntualidad, el cuidado con el vehículo y que el valor se dice claro desde el principio."}]};</script>
 <script src="asistente.js" defer></script>
 <script>(function(){try{var L=localStorage,S=sessionStorage;if(location.search.indexOf('yo=1')>-1)L.setItem('soy-de-la-casa','1');
 if(L.getItem('soy-de-la-casa')||S.getItem('visita-contada'))return;S.setItem('visita-contada','1');
@@ -338,7 +344,7 @@ pop.addEventListener("close",function(){H.classList.remove("bloqueo");if(antes&&
 pop.querySelector(".pop-x").addEventListener("click",ocultar);pop.querySelector(".pop-seg").addEventListener("click",ocultar);
 pop.addEventListener("click",function(e){if(e.target===pop)ocultar()});
 pop.querySelectorAll(".pop-acc a").forEach(function(a){a.addEventListener("click",function(){setTimeout(ocultar,150)})});
-if(!visto()){setTimeout(mostrar,5000);if(window.matchMedia&&matchMedia("(pointer:fine) and (min-width:960px)").matches)document.addEventListener("mouseout",salida)}
+if(!visto()){setTimeout(mostrar,4000);if(window.matchMedia&&matchMedia("(pointer:fine) and (min-width:960px)").matches)document.addEventListener("mouseout",salida)}
 })();
 </script>
 <script>
