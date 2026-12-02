@@ -333,8 +333,8 @@ if(navigator.sendBeacon)navigator.sendBeacon('https://n8n-production-003b9.up.ra
 (function(){var pop=document.getElementById("pop"),H=document.documentElement;
 if(!pop||typeof pop.showModal!=="function")return;
 var CLAVE="gruaslm-pop-visto",antes=null;
-var visto=function(){try{return sessionStorage.getItem(CLAVE)==="1"}catch(e){return false}};
-var marcar=function(){try{sessionStorage.setItem(CLAVE,"1")}catch(e){}};
+var ya=false,visto=function(){return ya};
+var marcar=function(){ya=true};
 var ocupado=function(){var a=document.activeElement,mm=document.getElementById("menu-movil");if(mm&&!mm.hidden)return true;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var as=document.querySelector(".asis");return !!(as&&!as.hidden&&as.offsetParent)};
 var salida=function(e){if(!e.relatedTarget&&e.clientY<=0)mostrar()};
 var mostrar=function(){if(visto()||pop.open)return;if(ocupado()){setTimeout(mostrar,4000);return}
